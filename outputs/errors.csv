@@ -1,0 +1,85 @@
+model,actual,predicted,unknown_words,total_words,text
+Naive Bayes,spam,ham,3,22,"FreeMsg Hey U, i just got 1 of these video/pic fones, reply WILD to this txt & ill send U my pics, hurry up Im so bored at work xxx (18 150p/rcvd STOP2stop)"
+Naive Bayes,spam,ham,5,9,Check Out Choose Your Babe Videos @ sms.shsex.netUN fgkslpoPW fgkslpo
+Naive Bayes,spam,ham,5,16,Burger King - Wanna play footy at a top stadium? Get 2 Burger King before 1st Sept and go Large or Super with Coca-Cola and walk out a winner
+Naive Bayes,ham,spam,1,3,Nokia phone is lovly..
+Naive Bayes,spam,ham,0,19,"Xmas & New Years Eve tickets are now on sale from the club, during the day from 10am till 8pm, and on Thurs, Fri & Sat night this week. They're selling fast!"
+Naive Bayes,spam,ham,1,5,RECPT 1/3. You have ordered a Ringtone. Your order is being processed...
+Naive Bayes,spam,ham,1,2,ringtoneking 84484
+Naive Bayes,spam,ham,2,7,Would you like to see my XXX pics they are so hot they were nearly banned in the uk!
+Naive Bayes,spam,ham,2,17,Dear Voucher Holder 2 claim your 1st class airport lounge passes when using Your holiday voucher call 08704439680. When booking quote 1st class x 2
+Naive Bayes,spam,ham,3,10,Want explicit SEX in 30 secs? Ring 02073162414 now! Costs 20p/min
+Naive Bayes,spam,ham,4,19,Babe: U want me dont u baby! Im nasty and have a thing 4 filthyguys. Fancy a rude time with a sexy bitch. How about we go slo n hard! Txt XXX SLO(4msgs)
+Naive Bayes,spam,ham,6,17,Hi its LUCY Hubby at meetins all day Fri & I will B alone at hotel U fancy cumin over? Pls leave msg 2day 09099726395 Lucy x Calls£1/minMobsmoreLKPOBOX177HP51FL
+Naive Bayes,spam,ham,1,8,We currently have a message awaiting your collection. To collect your message just call 08718723815.
+Naive Bayes,spam,ham,7,15,Want explicit SEX in 30 secs? Ring 02073162414 now! Costs 20p/min Gsex POBOX 2667 WC1N 3XX
+Naive Bayes,spam,ham,0,16,"Congrats! 1 year special cinema pass for 2 is yours. call 09061209465 now! C Suprman V, Matrix3, StarWars3, etc all 4 FREE! bx420-ip4-5we. 150pm. Dont miss out!"
+Naive Bayes,spam,ham,1,7,Missed call alert. These numbers called but left no message. 07008009200
+Naive Bayes,spam,ham,3,16,"In The Simpsons Movie released in July 2007 name the band that died at the start of the film? A-Green Day, B-Blue Day, C-Red Day. (Send A, B or C)"
+Naive Bayes,spam,ham,8,21,"Bored of speed dating? Try SPEEDCHAT, txt SPEEDCHAT to 80155, if you don't like em txt SWAP and get a new chatter! Chat80155 POBox36504W45WQ 150p/msg rcd 16"
+Naive Bayes,spam,ham,1,14,Ever thought about living a good life with a perfect partner? Just txt back NAME and AGE to join the mobile community. (100p/SMS)
+Naive Bayes,spam,ham,7,22,Send a logo 2 ur lover - 2 names joined by a heart. Txt LOVE NAME1 NAME2 MOBNO eg LOVE ADAM EVE 07123456789 to 87077 Yahoo! POBox36504W45WQ TxtNO 4 no ads 150p
+Naive Bayes,spam,ham,1,5,88066 FROM 88066 LOST 3POUND HELP
+Naive Bayes,spam,ham,7,23,ASKED 3MOBILE IF 0870 CHATLINES INCLU IN FREE MINS. INDIA CUST SERVs SED YES. L8ER GOT MEGA BILL. 3 DONT GIV A SHIT. BAILIFF DUE IN DAYS. I O £250 3 WANT £800
+Naive Bayes,spam,ham,1,8,Bought one ringtone and now getting texts costing 3 pound offering more tones etc
+Naive Bayes,spam,ham,2,16,Hey I am really horny want to chat or see me naked text hot to 69698 text charged at 150pm to unsubscribe text stop 69698
+Naive Bayes,spam,ham,3,7,"Latest News! Police station toilet stolen, cops have nothing to go on!"
+Naive Bayes,spam,ham,4,19,Hi if ur lookin 4 saucy daytime fun wiv busty married woman Am free all next week Chat now 2 sort time 09099726429 JANINExx Calls£1/minMobsmoreLKPOBOX177HP51FL
+Naive Bayes,spam,ham,1,10,U have a secret admirer who is looking 2 make contact with U-find out who they R*reveal who thinks UR so special-call on 09058094599
+Naive Bayes,spam,ham,2,10,Customer service annoncement. You have a New Years delivery waiting for you. Please call 07046744435 now to arrange delivery
+Naive Bayes,spam,ham,5,18,Santa calling! Would your little ones like a call from Santa Xmas Eve? Call 09077818151 to book you time. Calls1.50ppm last 3mins 30s T&C www.santacalling.com
+Naive Bayes,spam,ham,7,22,Send a logo 2 ur lover - 2 names joined by a heart. Txt LOVE NAME1 NAME2 MOBNO eg LOVE ADAM EVE 07123456789 to 87077 Yahoo! POBox36504W45WQ TxtNO 4 no ads 150p.
+Naive Bayes,spam,ham,1,11,Thanks for the Vote. Now sing along with the stars with Karaoke on your mobile. For a FREE link just reply with SING now.
+Naive Bayes,spam,ham,4,18,"Hi babe its Jordan, how r u? Im home from abroad and lonely, text me back if u wanna chat xxSP visionsms.com Text stop to stopCost 150p 08712400603"
+Naive Bayes,spam,ham,6,16,"TheMob>Hit the link to get a premium Pink Panther game, the new no. 1 from Sugababes, a crazy Zebra animation or a badass Hoody wallpaper-all 4 FREE!"
+Naive Bayes,spam,ham,1,14,"SMS. ac sun0819 posts HELLO:""You seem cool, wanted to say hi. HI!!!"" Stop? Send STOP to 62468"
+Logistic Regression,ham,spam,0,3,Send me the new number
+Logistic Regression,ham,spam,0,3,"Sir, i am waiting for your call, once free please call me."
+Logistic Regression,ham,spam,0,1,Are you free now?can i call now?
+Logistic Regression,spam,ham,5,9,Check Out Choose Your Babe Videos @ sms.shsex.netUN fgkslpoPW fgkslpo
+Logistic Regression,spam,ham,2,9,You will recieve your tone within the next 24hrs. For Terms and conditions please see Channel U Teletext Pg 750
+Logistic Regression,spam,ham,5,16,Burger King - Wanna play footy at a top stadium? Get 2 Burger King before 1st Sept and go Large or Super with Coca-Cola and walk out a winner
+Logistic Regression,ham,spam,1,3,Nokia phone is lovly..
+Logistic Regression,ham,spam,0,2,Glad to see your reply.
+Logistic Regression,spam,ham,0,19,"Xmas & New Years Eve tickets are now on sale from the club, during the day from 10am till 8pm, and on Thurs, Fri & Sat night this week. They're selling fast!"
+Logistic Regression,spam,ham,1,2,ringtoneking 84484
+Logistic Regression,spam,ham,2,17,Dear Voucher Holder 2 claim your 1st class airport lounge passes when using Your holiday voucher call 08704439680. When booking quote 1st class x 2
+Logistic Regression,spam,ham,3,10,Want explicit SEX in 30 secs? Ring 02073162414 now! Costs 20p/min
+Logistic Regression,spam,ham,4,19,Babe: U want me dont u baby! Im nasty and have a thing 4 filthyguys. Fancy a rude time with a sexy bitch. How about we go slo n hard! Txt XXX SLO(4msgs)
+Logistic Regression,spam,ham,6,17,Hi its LUCY Hubby at meetins all day Fri & I will B alone at hotel U fancy cumin over? Pls leave msg 2day 09099726395 Lucy x Calls£1/minMobsmoreLKPOBOX177HP51FL
+Logistic Regression,ham,spam,0,6,Text her. If she doesnt reply let me know so i can have her log in
+Logistic Regression,spam,ham,7,15,Want explicit SEX in 30 secs? Ring 02073162414 now! Costs 20p/min Gsex POBOX 2667 WC1N 3XX
+Logistic Regression,spam,ham,1,7,Missed call alert. These numbers called but left no message. 07008009200
+Logistic Regression,ham,spam,1,14,I (Career Tel) have added u as a contact on INDYAROCKS.COM to send FREE SMS. To remove from phonebook - sms NO to  &lt;#&gt;
+Logistic Regression,spam,ham,3,16,"In The Simpsons Movie released in July 2007 name the band that died at the start of the film? A-Green Day, B-Blue Day, C-Red Day. (Send A, B or C)"
+Logistic Regression,ham,spam,0,2,On the road so cant txt
+Logistic Regression,spam,ham,1,5,88066 FROM 88066 LOST 3POUND HELP
+Logistic Regression,spam,ham,7,23,ASKED 3MOBILE IF 0870 CHATLINES INCLU IN FREE MINS. INDIA CUST SERVs SED YES. L8ER GOT MEGA BILL. 3 DONT GIV A SHIT. BAILIFF DUE IN DAYS. I O £250 3 WANT £800
+Logistic Regression,ham,spam,0,3,.Please charge my mobile when you get up in morning.
+Logistic Regression,spam,ham,3,7,"Latest News! Police station toilet stolen, cops have nothing to go on!"
+Logistic Regression,ham,spam,0,3,Dont you have message offer
+Logistic Regression,ham,spam,1,4,Happy new years melody!
+Logistic Regression,ham,spam,0,3,what are your new years plans?
+Logistic Regression,ham,spam,1,6,Wot u up 2? Thout u were gonna call me!! Txt bak luv K
+Logistic Regression,ham,spam,0,3,I am waiting machan. Call me once you free.
+Linear SVM,ham,spam,0,3,Send me the new number
+Linear SVM,ham,spam,0,1,Are you free now?can i call now?
+Linear SVM,spam,ham,5,9,Check Out Choose Your Babe Videos @ sms.shsex.netUN fgkslpoPW fgkslpo
+Linear SVM,spam,ham,2,9,You will recieve your tone within the next 24hrs. For Terms and conditions please see Channel U Teletext Pg 750
+Linear SVM,spam,ham,5,16,Burger King - Wanna play footy at a top stadium? Get 2 Burger King before 1st Sept and go Large or Super with Coca-Cola and walk out a winner
+Linear SVM,ham,spam,0,2,Glad to see your reply.
+Linear SVM,spam,ham,0,19,"Xmas & New Years Eve tickets are now on sale from the club, during the day from 10am till 8pm, and on Thurs, Fri & Sat night this week. They're selling fast!"
+Linear SVM,spam,ham,1,2,ringtoneking 84484
+Linear SVM,spam,ham,2,17,Dear Voucher Holder 2 claim your 1st class airport lounge passes when using Your holiday voucher call 08704439680. When booking quote 1st class x 2
+Linear SVM,spam,ham,3,10,Want explicit SEX in 30 secs? Ring 02073162414 now! Costs 20p/min
+Linear SVM,spam,ham,4,19,Babe: U want me dont u baby! Im nasty and have a thing 4 filthyguys. Fancy a rude time with a sexy bitch. How about we go slo n hard! Txt XXX SLO(4msgs)
+Linear SVM,spam,ham,6,17,Hi its LUCY Hubby at meetins all day Fri & I will B alone at hotel U fancy cumin over? Pls leave msg 2day 09099726395 Lucy x Calls£1/minMobsmoreLKPOBOX177HP51FL
+Linear SVM,ham,spam,1,3,So when you gonna get rimac access 
+Linear SVM,spam,ham,7,15,Want explicit SEX in 30 secs? Ring 02073162414 now! Costs 20p/min Gsex POBOX 2667 WC1N 3XX
+Linear SVM,spam,ham,1,7,Missed call alert. These numbers called but left no message. 07008009200
+Linear SVM,ham,spam,1,14,I (Career Tel) have added u as a contact on INDYAROCKS.COM to send FREE SMS. To remove from phonebook - sms NO to  &lt;#&gt;
+Linear SVM,spam,ham,3,16,"In The Simpsons Movie released in July 2007 name the band that died at the start of the film? A-Green Day, B-Blue Day, C-Red Day. (Send A, B or C)"
+Linear SVM,ham,spam,0,2,On the road so cant txt
+Linear SVM,spam,ham,7,23,ASKED 3MOBILE IF 0870 CHATLINES INCLU IN FREE MINS. INDIA CUST SERVs SED YES. L8ER GOT MEGA BILL. 3 DONT GIV A SHIT. BAILIFF DUE IN DAYS. I O £250 3 WANT £800
+Linear SVM,ham,spam,0,3,.Please charge my mobile when you get up in morning.
+Linear SVM,spam,ham,3,7,"Latest News! Police station toilet stolen, cops have nothing to go on!"
